@@ -47,5 +47,7 @@ Need to have an account to quay.io with writting permissions to rhdevelopers org
 
 [source, bash]
 ----
+
+test webhook
 ./mvnw package -DskipTests -Dquarkus.container-image.push=true
 ----
